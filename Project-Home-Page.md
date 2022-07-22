@@ -71,15 +71,15 @@ It contains `class DataHandler:` which is built with three functions. The purpos
 
   a.`__init__(self, years):` 
 
-_This is used for initialisation of the object such as years and path._
+_This is used for initialization of the object such as years and path._
 
   b.`data_handler(self):`
 
-_This function is for the pre-process the required data into pandas dataframe. It sorts the data by years and keep them all in one data frame._
+_This function is to pre-process the required data into pandas data frame. It sorts the data by years and keep them all in one data frame._
 
   c. `print(self):`
 
-_This is to create the file for the dataframe of the sorted data._
+_This is to create the file for the data frame of the sorted data._
 
 _Here is the output of the combined and sorted data_
 ```    
@@ -111,7 +111,7 @@ _It is used to split the Pandas' data frame into two datasets: the training and 
 
 b. `def rf_model(x_train, y_train, x_test):`
 
-_This is used to run Random Forest Model with the split datasets._
+_This is used to run the Random Forest Model with the split datasets._
 
 _In `main.py`, both prediction and accuracy are calculated._
 
@@ -125,7 +125,7 @@ a.`__init__(self):`
 
 _This is used for assigning of input values to class attributes._
 
-b.`plotting(prediction, recorded_value):`
+b.`plotting (prediction, recorded_value):`
 
 _This is used to plot the recorded and predicted value of Chemical oxygen demand(COD) parameter._
 
@@ -137,12 +137,12 @@ This is used to create the log record of the project.
 
 In `GUI.py`, `class Interface(tk.Frame):` includes three methods:
 
-Aim of the class is to describe the accuracy of the predicted model and to show the comparison of the predicted and recorded data.
+The aim of the class is to describe the accuracy of the predicted model and to show the comparison of the predicted and recorded data.
 
 a.`__init__(self, master=None):`
-_This creates a tk frame. It works to create the title of the frame, the set the icon on the top and to format the box.It contains one label and three bottoms to show the description of the project working, the accuracy of the prediction and the plotting of the project._
+_This creates a [Tkinter](https://www.bing.com/ck/a?!&&p=c912d5c0698056bfJmltdHM9MTY1ODQ2ODYwMCZpZ3VpZD04NTMzNDg4Ni1lYTA0LTQ5MzMtYmQxMC1jNzAzMGM4Y2U2YmUmaW5zaWQ9NTYzMg&ptn=3&hsh=3&fclid=3126faf2-0981-11ed-b402-388c459c0b07&u=a1aHR0cHM6Ly93aWtpLnB5dGhvbi5vcmcvbW9pbi9Ua0ludGVy&ntb=1) frame. It works to create the title of the frame, to set the icon on the top and to format the box. It contains one label and three bottoms to show the description of the project working, the accuracy of the prediction and the plotting of the project._
 
-b.`message(self, message):`
+b.`message (self, message):`
 _This method is to display the message after clicking the button._
 
 `messages(self, message):`
@@ -152,7 +152,7 @@ c.`def plot(self):`
 _This is to show the plotting of the predicted and the measured values_
 
 ***
-###Inference
+### Inference
 > _RF model trains very quickly and is easy to use compared to other regression models, but for our data of waster water its accuracy is very low. Hence, other models needs to be tested for maximum efficiency._
 
 ***
